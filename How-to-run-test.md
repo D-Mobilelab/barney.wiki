@@ -3,7 +3,7 @@ This command runs test on console, for a single time.:
 grunt test
 ```
 
-
+***
 
 
 This command runs test, calculates updated coverage and opens browser to read it.:

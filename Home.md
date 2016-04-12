@@ -1,1 +1,8 @@
-Welcome to the barney wiki!
+* [How to clone Barney project](https://github.com/D-Mobilelab/barney/wiki/How-to-clone-Barney-project)
+* [How to create a new feature](https://github.com/D-Mobilelab/barney/wiki/How-to-create-a-new-feature)
+* [How to create a new version](https://github.com/D-Mobilelab/barney/wiki/How-to-create-a-new-version)
+* [How to generate and read documentation](https://github.com/D-Mobilelab/barney/wiki/How-to-generate-and-read-documentation)
+* [How to install Barney to your project](https://github.com/D-Mobilelab/barney/wiki/How-to-install-Barney-to-your-project)
+* [How to run test](https://github.com/D-Mobilelab/barney/wiki/How-to-run-test)
+* [How to try modules, with mock](https://github.com/D-Mobilelab/barney/wiki/How-to-try-modules,-with-mock)
+* [How to update Barney in your project](https://github.com/D-Mobilelab/barney/wiki/How-to-update-Barney-in-your-project)

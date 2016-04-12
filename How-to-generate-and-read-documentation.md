@@ -1,4 +1,4 @@
-- Generate and read doc:
+Generate and read doc:
 ```
 grunt doc
 ```

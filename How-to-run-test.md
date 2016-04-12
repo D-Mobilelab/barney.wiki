@@ -4,6 +4,8 @@ grunt test
 ```
 
 
+
+
 This command runs test, calculates updated coverage and opens browser to read it.:
 ```
 grunt coverage

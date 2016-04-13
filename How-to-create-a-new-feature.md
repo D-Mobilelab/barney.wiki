@@ -32,3 +32,5 @@ git push origin develop
 git branch -d feature/newfeature
 git push origin :feature/newfeature
 ```
+
+- When you are ready and you want to create a new version, read [How to create a new version](https://github.com/D-Mobilelab/barney/wiki/How-to-create-a-new-version)

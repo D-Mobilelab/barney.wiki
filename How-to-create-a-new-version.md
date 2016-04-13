@@ -38,3 +38,7 @@ git tag 2.0.0
 ```
 git push --tags origin
 ```
+- Push new documentation
+```
+git subtree push --prefix docs origin gh-pages
+```
